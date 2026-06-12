@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Zeina Khaled 👋
 
-<!--
-**zeinak112/zeinak112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Backend Web Developer** and a **Business Information Systems (BIS)** graduate. I specialize in building robust, scalable, and efficient web applications and RESTful APIs using PHP and the Laravel framework. 
 
-Here are some ideas to get you started:
+With a solid background combining business intelligence and software engineering, I bridge the gap between complex business logic and clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** PHP, Python, JavaScript, HTML5, CSS3, SQL
+- **Frameworks:** Laravel
+- **Databases:** MySQL
+- **Tools & Core Concepts:** Git & GitHub, Postman (API Testing), RESTful APIs, MVC Architecture
+---
+
+### 🚀 Featured Project
+- **[AI-Powered Fitness Tracker (Graduation Project)](https://github.com/zeinak112/gp-backend):** Developed a robust Laravel backend serving RESTful APIs for a real-time motion analysis fitness application.
+
+---
+
+### 📫 Connect with Me
+
+- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) 
+- **Email:** zeinak631@gmail.com
