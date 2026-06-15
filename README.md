@@ -21,5 +21,5 @@ With a solid background combining business intelligence and software engineering
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) 
+- **LinkedIn:** https://www.linkedin.com/in/zeinab-khaled-9a5ab8416/
 - **Email:** zeinak631@gmail.com
