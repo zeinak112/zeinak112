@@ -22,7 +22,8 @@ Superstore Profitability Analysis: Identified profit losses, discount impact, an
 
 RFM Customer Segmentation: Segmented customers using SQL, Python, and Tableau to identify revenue opportunities.
 
-🔗 Explore all projects: My Portfolio
+🔗 Explore all projects: My Portfolio [View My Data Analytics Portfolio](https://zeinak112.github.io/my_portfolio/)
+
 
 ---
 
