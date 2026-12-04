@@ -1,21 +1,58 @@
-# Hi there, I'm Zeina Khaled 👋
+# Hi there, I'm Zeinab Khaled 👋
 
-I am a passionate **Backend Web Developer** and a **Business Information Systems (BIS)** graduate. I specialize in building robust, scalable, and efficient web applications and RESTful APIs using PHP and the Laravel framework. 
+### Data Analyst | Business Information Systems (BIS) Graduate
 
-With a solid background combining business intelligence and software engineering, I bridge the gap between complex business logic and clean, maintainable code.
+I am a Business Information Systems (BIS) graduate passionate about transforming raw data into meaningful insights that support better business decisions.
+
+I work with **Excel, SQL, Python, Power BI, and Tableau** to collect, clean, analyze, and visualize data. I enjoy exploring datasets, identifying trends, solving business problems, and presenting findings through interactive dashboards and data-driven recommendations.
+
+I also have a technical background in Backend Development using PHP and Laravel, which gives me a deeper understanding of databases, APIs, and how information systems work.
+
+🚀 **Explore my portfolio:**  
+[View My Data Analytics Portfolio](https://zeinak112.github.io/my_portfolio/)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 📊 Featured Data Analytics Projects
 
-- **Languages:** PHP, Python, JavaScript, HTML5, CSS3, SQL
-- **Frameworks:** Laravel
-- **Databases:** MySQL
-- **Tools & Core Concepts:** Git & GitHub, Postman (API Testing), RESTful APIs, MVC Architecture
+
+🔗 Explore all projects: [My Portfolio](https://zeinak112.github.io/my_portfolio/)
+
 ---
 
-### 🚀 Featured Project
-- **[AI-Powered Fitness Tracker (Graduation Project)](https://github.com/zeinak112/gp-backend):** Developed a robust Laravel backend serving RESTful APIs for a real-time motion analysis fitness application.
+## 🛠️ Technical Skills
+
+**Data Analytics**
+- Microsoft Excel
+- SQL
+- Python (Pandas, NumPy)
+- Power BI
+- Tableau
+- Data Cleaning & Preparation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Statistical Analysis
+
+**Backend Development**
+- PHP
+- Laravel
+- MySQL
+- RESTful APIs
+- JavaScript
+- HTML & CSS
+
+**Tools**
+- Git & GitHub
+- Power Query
+- DAX
+- Postman
+
+---
+
+## 🎓 Education
+
+**Bachelor's Degree in Business Information Systems (BIS)**  
+Shorouk Academy – Egypt
 
 ---
 
