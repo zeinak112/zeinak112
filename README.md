@@ -12,11 +12,17 @@ I also have a technical background in Backend Development using PHP and Laravel,
 [View My Data Analytics Portfolio](https://zeinak112.github.io/my_portfolio/)
 
 ---
+📊 Featured Data Analytics Projects
 
-## 📊 Featured Data Analytics Projects
+Dubai Real Estate Investment Analysis: Analyzed real estate transactions, rental yields, price growth, and investment opportunities using Python and Power BI.
 
+HR Attrition Analysis: Explored employee attrition patterns using Excel, Python, and Power BI.
 
-🔗 Explore all projects: [My Portfolio](https://zeinak112.github.io/my_portfolio/)
+Superstore Profitability Analysis: Identified profit losses, discount impact, and business performance using Excel and Power BI.
+
+RFM Customer Segmentation: Segmented customers using SQL, Python, and Tableau to identify revenue opportunities.
+
+🔗 Explore all projects: My Portfolio
 
 ---
 
