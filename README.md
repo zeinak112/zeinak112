@@ -1,4 +1,4 @@
-# Hi there, I'm Zeinab Khaled 👋
+# Hi there, I'm Zeinab Elhusseiny
 
 ### Data Analyst | Business Information Systems (BIS) Graduate
 
